@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="pe.com.mipichanga">
+    <!-- Flutter needs it to communicate with the running application
+         to allow setting breakpoints, to provide hot reload, etc.
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application>
+        <!--<meta-data android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDVlFbgy1BhKkxBgNb1Cd0VBOCdMkJcrv0"/>-->
+
+        <!-- Production -->
+        <meta-data android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDlPPFfVtfKqq5W1lKMW5ZrsUx3PnV1pZw"/>
+    </application>
+</manifest>

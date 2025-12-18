@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "712670000342",
+    "project_id": "mi-pichanga-korgan",
+    "storage_bucket": "mi-pichanga-korgan.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712670000342:android:4a439394b99f5cb7f38577",
+        "android_client_info": {
+          "package_name": "pe.com.mipichanga"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "712670000342-alri0lkfgse0np9ei3be4g5vbvb6jf8i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "pe.com.mipichanga",
+            "certificate_hash": "f04ff36354b5a67121f830f1669d3facfd9696cf"
+          }
+        },
+        {
+          "client_id": "712670000342-nv5mja2adohq4cio3ir3uh4jhppliheh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "pe.com.mipichanga",
+            "certificate_hash": "22f00300765fc3fa64868d4baf857d93f61d4205"
+          }
+        },
+        {
+          "client_id": "712670000342-tj4bu18olh7ev2q7ottp3btrrqbmg4f7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "pe.com.mipichanga",
+            "certificate_hash": "f8568dc802c0dd17414e1141d8f5b2efade3d614"
+          }
+        },
+        {
+          "client_id": "712670000342-p2ifa1svat1puiqaoapu6khqn0t4ksl6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEtwJPbwS7so3nCvwHoJ_InBN1C7VhFCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "712670000342-p2ifa1svat1puiqaoapu6khqn0t4ksl6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "712670000342-kgkrn9rn7teeftf4bvn1kjbir4m9m0qu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "pe.com.mipichanga"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
